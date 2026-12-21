@@ -40,3 +40,9 @@ Switch between spreadsheets, filter entries, and roll dice inside Obsidian.
 - Switch to the **Spreadsheet** tab inside the plugin to add, edit, or remove items (saved automatically in `data.json`), export/import CSV files, click **Add CSV table** to add a new spreadsheet with any column format directly in Obsidian, or reset a bundled table back to its original rows.
 - Click the **Dark / Light** button in the plugin header or change **Color theme** under **Settings -> Table Vault Roller** to force Dark mode, Light mode, or match your Obsidian theme.
 - Adjust default dice sides, mapping mode, insert format, and callout type under **Settings -> Table Vault Roller**.
+
+## Sources
+- One Loot Table to Rule Them All from The Solution Hole
+- https://solutionhole.wordpress.com/2016/08/15/the-one-loot-table-to-rule-them-all/
+- Creature Loot PDF from GM Binder
+- https://www.gmbinder.com/share/-L9zV7_eIrs3bqQ_cNd5
