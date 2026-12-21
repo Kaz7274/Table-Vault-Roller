@@ -5,7 +5,7 @@ Switch between spreadsheets, filter entries, and roll dice inside Obsidian.
 - **Source files:** `fantasy-armory.xlsx`, `Loot Table1.xlsx`, `Creature_Loot.xlsx`
 - **Bundled rows:** 2679
 - **Plugin ID:** `table-vault-roller`
-- **Version:** 1.2.0
+- **Version:** 1.0.0
 
 ## Included spreadsheets
 
