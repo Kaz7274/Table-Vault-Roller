@@ -3,7 +3,7 @@
   "name": "Table Vault Roller",
   "version": "1.0.1",
   "minAppVersion": "1.0.1",
-  "description": "Switch between spreadsheets, filter entries, and roll dice inside Obsidian.",
+  "description": "Switch between spreadsheets, filter entries, and roll dice to determine outcome.",
   "author": "Kaz7274",
   "isDesktopOnly": false
 }
