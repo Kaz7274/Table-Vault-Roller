@@ -15,6 +15,11 @@ Switch between spreadsheets, filter entries, and roll dice inside Obsidian.
 - **Form Submissions** (Loot Table1.xlsx · 29 rows · 10 columns)
 - **Creature Loot** (Creature_Loot.xlsx · 1538 rows · 4 columns)
 
+## New Spreadsheet Recommended Format
+
+- **Creature Loot** Quantity - Item - Description - Creature
+- **General Items** Item, Description, Est. Value, Rarity, Weight, Category, Properties, Requirements, Author, Rarity Number (optional)
+
 ## Installation
 
 1. Unzip the downloaded archive so you have a folder named `table-vault-roller` containing `manifest.json`, `main.js`, and `styles.css`.
@@ -25,7 +30,7 @@ Switch between spreadsheets, filter entries, and roll dice inside Obsidian.
    *(On macOS and Linux, `.obsidian` is a hidden folder. Press `Cmd + Shift + .` in Finder or enable hidden files in your file manager.)*
 3. In Obsidian, open **Settings -> Community plugins**.
 4. Disable **Restricted mode** if prompted, click the **Reload plugins** button, and toggle **Table Vault Roller** on.
-5. **Updating an existing install:** replace the existing `table-vault-roller` folder instead of creating a duplicate copy, check that the version shown in Community plugins matches `1.2.0`, and toggle the plugin off and back on (or restart Obsidian).
+5. **Updating an existing install:** replace the existing `table-vault-roller` folder instead of creating a duplicate copy, check that the version shown in Community plugins matches the latest version, and toggle the plugin off and back on (or restart Obsidian).
 
 ## Usage
 
