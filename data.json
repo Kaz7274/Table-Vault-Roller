@@ -1,0 +1,14 @@
+{
+  "defaultCount": 1,
+  "defaultSides": 20,
+  "defaultModifier": 0,
+  "mappingMode": "proportional",
+  "theme": "auto",
+  "markdownFormat": "callout",
+  "calloutType": "info",
+  "openLocation": "right",
+  "activeSheetId": "loot-table1--items",
+  "activeSheetName": "Items",
+  "customRows": {},
+  "addedTables": []
+}
