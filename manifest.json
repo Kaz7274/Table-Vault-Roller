@@ -1,8 +1,8 @@
 {
   "id": "table-vault-roller",
   "name": "Table Vault Roller",
-  "version": "1.0.0",
-  "minAppVersion": "1.0.0",
+  "version": "1.0.1",
+  "minAppVersion": "1.0.1",
   "description": "Switch between spreadsheets, filter entries, and roll dice inside Obsidian.",
   "author": "Kaz7274",
   "isDesktopOnly": false
