@@ -1,9 +1,9 @@
 {
   "id": "table-vault-roller",
   "name": "Table Vault Roller",
-  "version": "1.0.3",
-  "minAppVersion": "1.0.3",
-  "description": "Switch between spreadsheets, filter entries, and roll dice to determine outcome.",
+  "version": "1.0.4",
+  "minAppVersion": "1.0.4",
+  "description": "Switch between spreadsheets, filter entries, and roll dice to determine outcomes.",
   "author": "Kaz7274",
   "isDesktopOnly": false
 }

@@ -612,3 +612,416 @@
 .rv-table-vault-roller-file-hidden {
   display: none;
 }
+
+/* Multi-select filter dropdowns & removable chips */
+.rv-table-vault-roller-ms-wrap {
+  position: relative;
+}
+
+.rv-table-vault-roller-ms-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  border: 1px solid var(--rv-table-vault-roller-border);
+  border-radius: var(--radius-s);
+  background: var(--rv-table-vault-roller-surface);
+  color: var(--rv-table-vault-roller-text);
+  font-size: 12px;
+  padding: 5px 8px;
+  cursor: pointer;
+  box-shadow: none;
+  text-align: left;
+}
+
+.rv-table-vault-roller-ms-trigger:hover {
+  border-color: var(--rv-table-vault-roller-accent);
+}
+
+.rv-table-vault-roller-ms-menu {
+  margin-top: 4px;
+  border: 1px solid var(--rv-table-vault-roller-border);
+  border-radius: var(--radius-s);
+  background: var(--rv-table-vault-roller-bg);
+  max-height: 180px;
+  overflow-y: auto;
+  padding: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rv-table-vault-roller-ms-opt {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 4px 6px;
+  border-radius: var(--radius-s);
+  font-size: 12px;
+  color: var(--rv-table-vault-roller-text);
+  cursor: pointer;
+}
+
+.rv-table-vault-roller-ms-opt:hover {
+  background: var(--rv-table-vault-roller-surface-hover);
+}
+
+.rv-table-vault-roller-ms-opt-left {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.rv-table-vault-roller-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-top: 5px;
+}
+
+.rv-table-vault-roller-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--rv-table-vault-roller-accent);
+  border-radius: var(--radius-s);
+  background: var(--rv-table-vault-roller-surface);
+  color: var(--rv-table-vault-roller-text);
+  font-size: 11px;
+  padding: 2px 4px 2px 7px;
+}
+
+.rv-table-vault-roller-chip-rm {
+  border: none;
+  background: transparent;
+  color: var(--rv-table-vault-roller-muted);
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1;
+  padding: 0 2px;
+  box-shadow: none;
+}
+
+.rv-table-vault-roller-chip-rm:hover {
+  color: var(--rv-table-vault-roller-text);
+}
+
+/* Mode switch & Hoard mode */
+.rv-table-vault-roller-mode-row {
+  display: flex;
+  gap: 4px;
+  background: var(--rv-table-vault-roller-surface);
+  border: 1px solid var(--rv-table-vault-roller-border);
+  border-radius: var(--radius-s);
+  padding: 3px;
+}
+
+.rv-table-vault-roller-mode-btn {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--rv-table-vault-roller-muted);
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: var(--radius-s);
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.rv-table-vault-roller-mode-btn.is-active {
+  background: var(--rv-table-vault-roller-bg);
+  color: var(--rv-table-vault-roller-text);
+  font-weight: 600;
+  border: 1px solid var(--rv-table-vault-roller-border);
+}
+
+.rv-table-vault-roller-hoard-panel {
+  border: 1px solid var(--rv-table-vault-roller-border);
+  border-radius: var(--radius-m);
+  background: var(--rv-table-vault-roller-surface);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rv-table-vault-roller-hoard-tables {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.rv-table-vault-roller-hoard-check {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 12px;
+  padding: 3px 4px;
+  cursor: pointer;
+  border-radius: var(--radius-s);
+}
+
+.rv-table-vault-roller-hoard-check:hover {
+  background: var(--rv-table-vault-roller-surface-hover);
+}
+
+.rv-table-vault-roller-hoard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-top: 1px solid var(--rv-table-vault-roller-border);
+  padding-top: 8px;
+}
+
+.rv-table-vault-roller-hoard-item {
+  border-bottom: 1px solid var(--rv-table-vault-roller-border);
+  padding-bottom: 8px;
+}
+
+.rv-table-vault-roller-hoard-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+/* Filters & weighting config tab */
+.rv-table-vault-roller-cfg-section {
+  border: 1px solid var(--rv-table-vault-roller-border);
+  border-radius: var(--radius-m);
+  background: var(--rv-table-vault-roller-surface);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rv-table-vault-roller-cfg-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.rv-table-vault-roller-wt-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rv-table-vault-roller-wt-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  border: 1px solid var(--rv-table-vault-roller-border);
+  border-radius: var(--radius-s);
+  background: var(--rv-table-vault-roller-bg);
+  padding: 5px 8px;
+  font-size: 12px;
+}
+
+.rv-table-vault-roller-cfg-col-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rv-table-vault-roller-cfg-col-card {
+  border: 1px solid var(--rv-table-vault-roller-border);
+  border-radius: var(--radius-s);
+  background: var(--rv-table-vault-roller-bg);
+  padding: 7px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.rv-table-vault-roller-cfg-col-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.rv-table-vault-roller-cfg-col-checks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-size: 11px;
+  color: var(--rv-table-vault-roller-muted);
+}
+
+.rv-table-vault-roller-cfg-col-checks label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+/* Permanent delete warning dialog */
+.rv-table-vault-roller-danger-box {
+  border: 1px solid rgba(220, 38, 38, 0.45);
+  border-radius: var(--radius-m);
+  background: rgba(220, 38, 38, 0.08);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rv-table-vault-roller-danger-msg {
+  font-size: 12px;
+  font-weight: 600;
+  color: #b91c1c;
+}
+
+.rv-table-vault-roller-theme-dark .rv-table-vault-roller-danger-msg {
+  color: #fca5a5;
+}
+
+/* Obsidian note picker */
+.rv-table-vault-roller-note-picker {
+  border: 1px solid var(--rv-table-vault-roller-border);
+  border-radius: var(--radius-m);
+  background: var(--rv-table-vault-roller-surface);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rv-table-vault-roller-note-list {
+  max-height: 180px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.rv-table-vault-roller-note-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  text-align: left;
+  width: 100%;
+  border: 1px solid transparent;
+  border-radius: var(--radius-s);
+  background: var(--rv-table-vault-roller-bg);
+  color: var(--rv-table-vault-roller-text);
+  font-size: 12px;
+  padding: 5px 8px;
+  cursor: pointer;
+  box-shadow: none;
+}
+
+.rv-table-vault-roller-note-item:hover {
+  border-color: var(--rv-table-vault-roller-accent);
+}
+
+/* Floating minimizable, draggable, resizable quick roll modal */
+.rv-table-vault-roller-float {
+  position: fixed;
+  z-index: 60;
+  display: flex;
+  flex-direction: column;
+  background: var(--background-primary);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+  min-width: 280px;
+  min-height: 220px;
+  max-width: calc(100vw - 16px);
+  max-height: calc(100vh - 16px);
+  overflow: hidden;
+}
+
+.rv-table-vault-roller-float.is-minimized {
+  min-height: 0 !important;
+  height: auto !important;
+  width: 280px !important;
+}
+
+.rv-table-vault-roller-float-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary);
+  cursor: move;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+.rv-table-vault-roller-float.is-minimized .rv-table-vault-roller-float-header {
+  border-bottom: none;
+}
+
+.rv-table-vault-roller-float-title {
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.rv-table-vault-roller-float-ctrls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.rv-table-vault-roller-float-btn {
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  border-radius: var(--radius-s);
+  width: 22px;
+  height: 22px;
+  line-height: 1;
+  font-size: 13px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: none;
+  padding: 0;
+}
+
+.rv-table-vault-roller-float-btn:hover {
+  background: var(--background-modifier-hover);
+  color: var(--text-normal);
+}
+
+.rv-table-vault-roller-float-body {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.rv-table-vault-roller-float.is-minimized .rv-table-vault-roller-float-body,
+.rv-table-vault-roller-float.is-minimized .rv-table-vault-roller-float-resize {
+  display: none;
+}
+
+.rv-table-vault-roller-float-resize {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 14px;
+  height: 14px;
+  cursor: nwse-resize;
+  background: linear-gradient(135deg, transparent 50%, var(--text-muted) 50%, var(--text-muted) 65%, transparent 65%, transparent 80%, var(--text-muted) 80%);
+  opacity: 0.55;
+}
