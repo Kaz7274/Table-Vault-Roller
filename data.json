@@ -7,8 +7,180 @@
   "markdownFormat": "callout",
   "calloutType": "info",
   "openLocation": "right",
-  "activeSheetId": "loot-table1--items",
-  "activeSheetName": "Items",
+  "activeSheetId": "fantasy-armory--armory-loot",
+  "activeSheetName": "Armory & Loot",
   "customRows": {},
-  "addedTables": []
+  "tableConfigs": {
+    "5e-creature-loot--creature-loot": {
+      "titleColumn": "Item",
+      "descriptionColumn": "Description",
+      "weightColumn": "",
+      "rangeColumn": "",
+      "columns": [
+        {
+          "key": "Quantity",
+          "label": "Quantity",
+          "type": "number",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": true,
+          "showInKicker": false
+        },
+        {
+          "key": "Item",
+          "label": "Item",
+          "type": "text",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": false,
+          "showInKicker": false
+        },
+        {
+          "key": "Description",
+          "label": "Description",
+          "type": "text",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": false,
+          "showInKicker": false
+        },
+        {
+          "key": "Creature",
+          "label": "Creature",
+          "type": "text",
+          "currencyUnit": "",
+          "filterable": true,
+          "showInOutput": true,
+          "showInKicker": false
+        }
+      ],
+      "weightSource": "numeric"
+    },
+    "5e-olttrta-loot-table--all-loot": {
+      "titleColumn": "Item",
+      "descriptionColumn": "Description",
+      "weightColumn": "",
+      "rangeColumn": "",
+      "columns": [
+        {
+          "key": "Item",
+          "label": "Item",
+          "type": "text",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": false,
+          "showInKicker": false
+        },
+        {
+          "key": "Description",
+          "label": "Description",
+          "type": "text",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": false,
+          "showInKicker": false
+        },
+        {
+          "key": "Est. Value",
+          "label": "Est. Value",
+          "type": "currency",
+          "currencyUnit": "gp",
+          "filterable": true,
+          "showInOutput": true,
+          "showInKicker": true
+        },
+        {
+          "key": "Rarity",
+          "label": "Rarity",
+          "type": "text",
+          "currencyUnit": "",
+          "filterable": true,
+          "showInOutput": true,
+          "showInKicker": false
+        },
+        {
+          "key": "Weight",
+          "label": "Weight",
+          "type": "text",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": true,
+          "showInKicker": false
+        },
+        {
+          "key": "Category",
+          "label": "Category",
+          "type": "category",
+          "currencyUnit": "",
+          "filterable": true,
+          "showInOutput": true,
+          "showInKicker": true
+        },
+        {
+          "key": "Properties",
+          "label": "Properties",
+          "type": "text",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": false,
+          "showInKicker": true
+        },
+        {
+          "key": "Requirements",
+          "label": "Requirements",
+          "type": "text",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": true,
+          "showInKicker": false
+        },
+        {
+          "key": "Author",
+          "label": "Author",
+          "type": "category",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": false,
+          "showInKicker": false
+        },
+        {
+          "key": "Rarity Number",
+          "label": "Rarity Number",
+          "type": "number",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": false,
+          "showInKicker": false
+        },
+        {
+          "key": "Random Order",
+          "label": "Random Order",
+          "type": "number",
+          "currencyUnit": "",
+          "filterable": false,
+          "showInOutput": false,
+          "showInKicker": false
+        }
+      ],
+      "weightSource": "category",
+      "categoryWeight": {
+        "column": "Rarity",
+        "weights": {}
+      }
+    }
+  },
+  "addedTables": [],
+  "deletedTableIds": [
+    "tvr-md--tvr",
+    "tvr-md--tab-1",
+    "tvr-md--tab-2",
+    "tvr-md--tab-1-2",
+    "tvr-md--tab-2-2"
+  ],
+  "modalBounds": {
+    "x": 494,
+    "y": 272,
+    "width": 912,
+    "height": 649
+  }
 }
